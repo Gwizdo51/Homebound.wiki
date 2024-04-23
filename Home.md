@@ -10,12 +10,18 @@ On peut commencer une nouvelle partie en cliquant sur le bouton correspondant.
 
 Seule la lune est accessible pour l'instant.
 
-La fenêtre de gauche nous indique les colons (ingénieurs, scientifiques et pilotes), les ressources (eau, nourriture, énergie électrique, minerais et métaux raffinés), et les objets fabriqués (vaisseaux et modules) de la colonie actuelle.
+La fenêtre de gauche nous indique les colons (**ingénieurs**, **scientifiques** et **pilotes**), les ressources (**eau**, **nourriture**, **énergie électrique**, **minerais** et **métaux raffinés**), et les objets fabriqués (**vaisseaux** et **modules**) de la colonie actuelle.
 
-La grille au milieu de l'écran représente les endroits où les bâtiments peuvent être construits. On peut sélectionner des cases en cliquant dessus, et les déselectionner avec un clic droit.<br>
+minerais et métaux disponibles :
+- Fer (Fe)
+- Aluminium (Al)
+- Cuivre (Cu)
+- Titane (Ti)
+
+La grille au milieu de l'écran représente les endroits où les bâtiments peuvent être construits. On peut sélectionner des cases avec un clic gauche, et les déselectionner avec un clic droit.<br>
 Liste des bâtiments possibles :
-- **QG** : ...
-- **entrepôt** : ...
+- **QG** : Le quartier général de la colonie - ne peut pas être détruit - offre un espace de stockage basique pour toutes les ressources de la colonie.
+- **entrepôt** : les entrepôts permettent de stocker des matières solides (nourriture, minerais et métaux raffinés
 - **réservoirs** : ...
 - **panneaux solaires** : ...
 - **foreuse** : ...
