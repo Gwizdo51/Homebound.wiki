@@ -1,6 +1,6 @@
 # Comment jouer
 
-Pour l'instant, on ne peut pas faire *grand chose*.
+Pour l'instant, on ne peut pas faire *grand* chose.
 
 ## Ecran d'accueil
 
